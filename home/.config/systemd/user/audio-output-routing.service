@@ -1,0 +1,11 @@
+[Unit]
+Description=Route audio between Bluetooth headphones and GoXLR
+After=pipewire-pulse.service wireplumber.service
+
+[Service]
+ExecStart=%h/.local/bin/audio-output-routing
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target
