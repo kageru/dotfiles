@@ -1,35 +1,20 @@
-vim.cmd [[packadd packer.nvim]]
+vim.pack.add({
+  -- Visual
+  'https://github.com/phanviet/vim-monokai-pro.git',
+  'https://github.com/nvim-treesitter/nvim-treesitter.git',
 
-return require('packer').startup(function()
-    -- Visual
-    use 'phanviet/vim-monokai-pro'
-    use 'vim-airline/vim-airline'
-    use 'nvim-treesitter/nvim-treesitter'
+  -- Completion
+  'https://github.com/hrsh7th/nvim-cmp.git',
+  'https://github.com/hrsh7th/cmp-nvim-lsp.git',
+  'https://github.com/hrsh7th/cmp-nvim-lua.git',
+  'https://github.com/hrsh7th/cmp-nvim-lsp-signature-help.git',
+  'https://github.com/hrsh7th/cmp-path.git',
+  'https://github.com/hrsh7th/cmp-buffer.git',
 
-    -- Management
-    use 'williamboman/mason.nvim'    
-    use 'williamboman/mason-lspconfig.nvim'
-    use 'neovim/nvim-lspconfig' 
+  -- Languages
+  'https://github.com/rust-lang/rust.vim.git',
 
-    -- Completion
-    use 'hrsh7th/nvim-cmp'
-    -- use 'sirver/UltiSnips'
-    use 'honza/vim-snippets'
-    use 'hrsh7th/cmp-nvim-lsp'
-    use 'hrsh7th/cmp-nvim-lua'
-    use 'hrsh7th/cmp-nvim-lsp-signature-help'
-    use 'hrsh7th/cmp-path'
-    use 'hrsh7th/cmp-buffer'
-    use 'hrsh7th/vim-vsnip'
-    use "rafamadriz/friendly-snippets"
-
-    -- Languages
-    use 'mrcjkb/rustaceanvim'
-    use 'rust-lang/rust.vim'
-    use 'mrcjkb/haskell-tools.nvim'
-
-    -- Misc
-    use 'mileszs/ack.vim'
-    use 'lotabout/skim.vim'
-    use 'tpope/vim-fugitive'
-end)
+  -- Misc
+  'https://github.com/lotabout/skim.vim.git',
+  'https://github.com/tpope/vim-fugitive.git',
+})

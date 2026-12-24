@@ -76,4 +76,4 @@ zstyle ':completion:*:options' auto-description '%d'
 
 setopt nonomatch
 
-source /usr/share/fzf/key-bindings.zsh
+source /usr/share/skim/key-bindings.zsh
